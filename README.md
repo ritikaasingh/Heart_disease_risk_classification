@@ -31,12 +31,12 @@ notebooks/
   01_EDA_Preprocessing.ipynb                      Ritika
   02_models_logreg_naive_bayes.ipynb              Ritika: Logistic Regression (baseline), Naive Bayes
   03_models_knn_svm_nn.ipynb                      Shivam: KNN, SVM, Neural network
-  04_models_trees.ipynb                           Gaurav: Decision Tree, Random Forest, Gradient Boosting, XGBoost
+  04_models_trees.ipynb                           Gourav: Decision Tree, Random Forest, Gradient Boosting, XGBoost
   05_clustering_kmeans_gmm.ipynb                  Ritika: K-Means, GMM risk profiles
   06_final_evaluation.ipynb                       Shivam: final comparison + one-time test (later)
-app/streamlit_app.py                              Gaurav: Streamlit app
+app/streamlit_app.py                              Shivam: Streamlit app
 models/                                           fitted preprocessors (+ final model later)
-reports/figures/                                  Ritika
+reports/figures/                                  Gourav
 
 
 
