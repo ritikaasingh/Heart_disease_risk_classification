@@ -1,7 +1,7 @@
 HEAD
 # Heart Disease (Cardiovascular Disease) Risk Classification
 
-AIT511 Machine Learning: Course Project II, problem 3.6. **Team:** Ritika, Shivam, Gaurav.
+AIT511 Machine Learning: Course Project II, problem 3.6. **Team:** Ritika, Shivam, Gourav.
 An educational project. **Not a medical diagnostic tool.**
 
 # Heart_disease_risk_classification
